@@ -1,6 +1,4 @@
-Sarah Huang: Class of 2022
-
-Hey! I'm an intended Chemical Engineering major in the College of Engineering, and I'm shadowing the Fluoride Gravity subteam at AguaClara. I'm so grateful for the opportunity to be a part of a global mission to become more sustainable. 
+Hey! My name is Sarah and I'm an intended Chemical Engineering major in the College of Engineering. I'm currently shadowing the Fluoride Gravity subteam at AguaClara, and I'm so excited for the opportunity to be a part of a global mission to more make the world more sustainable. 
 
 
 Some facts about me:
